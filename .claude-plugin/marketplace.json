@@ -1,0 +1,14 @@
+{
+  "name": "weiver",
+  "owner": {
+    "name": "PotatohCode"
+  },
+  "description": "weiver: a Claude Code plugin for rigorous, independently verified work.",
+  "plugins": [
+    {
+      "name": "weiver",
+      "source": "./",
+      "description": "Rigorous, verified work: /route playbooks, independent verifier, arena, interrogate, swarm."
+    }
+  ]
+}

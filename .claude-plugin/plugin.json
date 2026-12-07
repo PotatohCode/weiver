@@ -1,0 +1,19 @@
+{
+  "name": "weiver",
+  "description": "Rigorous, verified work for any output: /route classifies the task and stakes tier, runs a playbook, and has a fresh-context verifier prove the result before it is called done.",
+  "version": "0.1.0",
+  "author": {
+    "name": "PotatohCode"
+  },
+  "homepage": "https://github.com/PotatohCode/weiver",
+  "repository": "https://github.com/PotatohCode/weiver",
+  "license": "MIT",
+  "keywords": [
+    "verification",
+    "planning",
+    "workflow",
+    "agents",
+    "evals",
+    "playbooks"
+  ]
+}
